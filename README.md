@@ -8,9 +8,13 @@ Let DEVOUR choose the language and font for your mods. Each mod loads its own tr
 
 ## Install
 
-Install [BepInEx 6 IL2CPP for Windows x64](https://builds.bepinex.dev/projects/bepinex_be), run DEVOUR once to generate the interop assemblies and exit. Build the files below using the [build instructions](#build-and-test).
+Download the Windows x64 ZIP from [GitHub Releases](https://github.com/CQMHV/DEVOUR-LocalizationAPI/releases/latest) or [Nexus Mods](https://www.nexusmods.com/devour/mods/30). Both sites offer the same manual installation package. No compilation is required.
 
-1. Copy `Devour.LocalizationAPI.dll` to `BepInEx/plugins/` once. The API has no translation file of its own.
+Install [BepInEx 6 Unity IL2CPP for Windows x64](https://builds.bepinex.dev/projects/bepinex_be) separately. On first setup, start DEVOUR once and exit. Close the game before installing plugins.
+
+Merge the `BepInEx` folder from each ZIP into the folder containing `DEVOUR.exe`. Keep the folder structure intact and only one copy of each plugin.
+
+1. The API has no translation file of its own.
 2. Keep each dependent mod's translation file next to its DLL. Restart DEVOUR after editing a file.
 3. Change language in the game options. Each player can use a different language. If a mod fails to load, check `BepInEx/LogOutput.log` for file, language and key errors.
 

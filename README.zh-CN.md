@@ -4,11 +4,15 @@
 
 Windows x64 桌面版 DEVOUR 的本机语言接口，1.0.0。使用 BepInEx 6 Unity IL2CPP。单独安装不会添加菜单，也不会发送联机消息。
 
-首次使用模组时，先安装 [Windows x64 版 BepInEx 6 IL2CPP](https://builds.bepinex.dev/projects/bepinex_be)，启动游戏一次后退出。插件文件可按下方构建说明生成。
-
 ## 玩家安装
 
-1. 退出游戏，确认已安装 BepInEx。将 `Devour.LocalizationAPI.dll` 放入 `BepInEx/plugins/`，保留一份即可。
+从 [GitHub Releases](https://github.com/CQMHV/DEVOUR-LocalizationAPI/releases/latest) 或 [Nexus Mods](https://www.nexusmods.com/devour/mods/30) 下载 Windows x64 压缩包。两个平台提供相同的手动安装包，无需自行编译。
+
+首次使用模组时，先安装 [Windows x64 版 BepInEx 6 IL2CPP](https://builds.bepinex.dev/projects/bepinex_be)，启动游戏一次后退出。已安装加载器的玩家请先退出游戏。
+
+将每个压缩包里的 `BepInEx` 文件夹依次合并到 `DEVOUR.exe` 所在目录。保留压缩包内的目录结构，每个插件只保留一份。
+
+1. 本接口没有独立的翻译文件。
 2. 安装需要的模组。每个模组的 `*.Localization.json` 必须与它自己的 DLL 放在一起。菜单、辅助功能和 VRM 分别使用自己的文件。
 3. 在游戏设置中更改语言。已打开的模组界面会随游戏更新，部分文字缺失时单独使用英文。玩家可以各自选择语言。
 
