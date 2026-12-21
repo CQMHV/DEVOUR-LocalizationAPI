@@ -6,7 +6,7 @@ using Object = UnityEngine.Object;
 
 namespace Devour.LocalizationAPI;
 
-[BepInPlugin(LocalizationApi.PluginId, "DEVOUR Localization API", "0.1.0")]
+[BepInPlugin(LocalizationApi.PluginId, "DEVOUR Localization API", "1.0.0")]
 [BepInProcess("DEVOUR.exe")]
 public sealed class Plugin : BasePlugin
 {

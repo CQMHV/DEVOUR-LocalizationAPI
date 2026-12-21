@@ -2,9 +2,9 @@
 
 [English](README.md) · [更新日志](CHANGELOG.md) · [许可与来源](NOTICE.md)
 
-Windows x64 桌面版 DEVOUR 的本机语言接口，开发版 0.1.0。使用 BepInEx 6 Unity IL2CPP。单独安装不会添加菜单，也不会发送联机消息。
+Windows x64 桌面版 DEVOUR 的本机语言接口，1.0.0。使用 BepInEx 6 Unity IL2CPP。单独安装不会添加菜单，也不会发送联机消息。
 
-本仓库提供开发版源码。首次使用模组时，先安装 [Windows x64 版 BepInEx 6 IL2CPP](https://builds.bepinex.dev/projects/bepinex_be)，启动游戏一次后退出。插件文件可按下方构建说明生成。
+首次使用模组时，先安装 [Windows x64 版 BepInEx 6 IL2CPP](https://builds.bepinex.dev/projects/bepinex_be)，启动游戏一次后退出。插件文件可按下方构建说明生成。
 
 ## 玩家安装
 

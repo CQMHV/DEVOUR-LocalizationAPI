@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md) · [Changelog](CHANGELOG.md) · [Attribution](NOTICE.md)
 
-**0.1.0 development source · Windows x64 · BepInEx 6 IL2CPP**
+**1.0.0 · Windows x64 · BepInEx 6 IL2CPP**
 
 Let DEVOUR choose the language and font for your mods. Each mod loads its own translations and can update its UI and BepInEx configuration descriptions when you change language. The API runs locally and adds no menu or network traffic.
 
