@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: AGPL-3.0-only
 namespace Devour.LocalizationAPI;
 
 /// <summary>Unity main thread only. Wait for the first valid game language before drawing UI.</summary>
